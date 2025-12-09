@@ -1,0 +1,23 @@
+package com.oracle.oBootjpa01.service;
+
+import org.springframework.stereotype.Service;
+
+import com.oracle.oBootjpa01.domain.Member;
+import com.oracle.oBootjpa01.repository.MemberRepository;
+
+@Service
+public class MemberService {
+	// DI -- MemberRepository 연동
+	private final MemberRepository memberRepository;
+	
+	public MemberService(MemberRepository memberRepository) {
+		this.memberRepository = memberRepository;
+	}
+	
+	// 회원 가입
+	public Long memberSave(Member member) {
+		Member member1 = memberRepository.memberSave(member);
+		System.out.println("MemberService memberSave member1.getId()->"+member1.getId());
+		return member1.getId();
+	}
+}

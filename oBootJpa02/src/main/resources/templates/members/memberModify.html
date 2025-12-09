@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>Member 수정</h1>
+	<div class="container">
+        <form th:action="@{/memberUpdate}" method="post"> 
+            <div>
+                <input type="hidden"  name="id" th:value="${member.id}" />
+            </div>
+           <div>
+                <input type="hidden"  name="teamid" th:value="${member.team.team_id}" />
+            </div>
+            <div>
+                <label for="name">이름</label>
+                <input type="text" name="name" th:value="${member.name}" />
+            </div>
+             <div>
+                <label for="teamname">팀이름</label>
+                <input type="text"  name="teamname" th:value="${member.team.name}" />
+            </div>
+            <div>
+                 <button type="submit">수정</button>
+            </div>
+        </form>
+	
+	</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+INDEX VERSION 1.134
+C:\spring\springSrc\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3150990899.index
+\oBootBoard02\src\main\java
+C:\spring\springSrc\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1935844442.index
+\oBootBoard02\src\main\java
+C:\spring\springSrc\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2528155646.index
+\oBootBoard02_1\src\main\java
+C:\spring\springSrc\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4238916804.index
+\oBootBoard02_1\src\main\java
+C:\spring\springSrc\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2876085444.index
+\oBootBoard02\src\main\java

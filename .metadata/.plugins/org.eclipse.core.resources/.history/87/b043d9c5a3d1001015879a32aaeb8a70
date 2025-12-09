@@ -1,0 +1,45 @@
+package com.oracle.oBootjpa01.controller;
+
+import java.util.List;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import com.oracle.oBootjpa01.domain.Member;
+import com.oracle.oBootjpa01.service.MemberService;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Controller
+@Slf4j
+public class MemberController {
+
+		private final MemberService memberService;
+		
+		public MemberController(MemberService memberService) {
+			this.memberService = memberService;
+		}
+        // 회원 등록 폼
+		@GetMapping("/members/new")
+		public String createForm() {
+			log.info("MemberController createForm Start...");
+			return "members/createMemberForm";
+		}
+		
+		@PostMapping("/members/save")
+		public String memberSave(Member member1) {
+			log.info("MemberController memberSave Start...");
+			
+			Long id = memberService.memberSave(member1);
+			return "redirect:/";
+		}
+		
+		public String listMember() {
+            log.info("MemberController listMember Start...");
+            List<Member> memberList = memberService.getListMember();
+            return "members/memberList";
+        }
+		
+		
+}

@@ -1,0 +1,23 @@
+server:
+  port: 8382
+  
+# Oracle Connect
+# Datasource Bean 생성
+spring:
+  datasource:
+    driver-class-name: oracle.jdbc.driver.OracleDriver
+    url: jdbc:oracle:thin:@localhost:1521/xe
+    username: person01
+    password: tiger
+
+  # View Resolver --> jsp
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+      suffix: .jsp
+    
+    
+# Mybatis
+mybatis:
+  config-location: classpath:configuration.xml
+  mapper-locations: classpath:mappers/*.xml     

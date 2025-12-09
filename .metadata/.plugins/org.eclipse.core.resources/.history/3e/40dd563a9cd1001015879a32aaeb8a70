@@ -1,0 +1,5 @@
+package com.oracle.oBootjpa01.service;
+
+public class MemberService {
+
+}

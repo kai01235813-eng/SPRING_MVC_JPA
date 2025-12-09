@@ -1,0 +1,30 @@
+package com.oracle.oBootjpa01.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.oracle.oBootjpa01.service.MemberService;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Controller
+@Slf4j
+public class MemberController {
+
+		private final MemberService memberService;
+		
+		public MemberController(MemberService memberService) {
+			this.memberService = memberService;
+		}
+        // 회원 등록 폼
+		@GetMapping("/members/new")
+		public String createForm() {
+			log.info("MemberController createForm Start...");
+			return "members/createMemberForm";
+		}
+		
+		
+		
+		
+		
+}

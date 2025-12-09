@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" 
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd"> 
+
+<mapper namespace="com.oracle.oBootBoard02.EmpMapper">
+                
+	<select id="tkEmpAllList" resultType="EmpDto">
+		SELECT *
+		FROM emp
+		ORDER BY emp_no
+	</select>
+	<select id="tkEmpSelOne" parameterType="int" resultType="EmpDto">
+		SELECT *
+		FROM emp
+		WHERE emp_no = #{emp_no}
+	</select>
+
+</mapper>

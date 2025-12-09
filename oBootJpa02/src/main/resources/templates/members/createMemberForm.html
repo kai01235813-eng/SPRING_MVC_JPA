@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>JPA 회원등록2</h1>
+	<div class="container">
+		<form action="/memberSave" method="post">
+            <div>
+                <label for="name">이름</label>
+                <input type="text" id="name" name="name" />
+            </div>
+            <div>
+                <label for="city">급여</label>
+                <input type="text" id="sal" name="sal" />
+            </div>
+            <div>
+                <label for="teamname">팀이름</label>
+                <input type="text" id="teamname" name="teamname" />
+            </div>
+                 <button type="submit">등록</button>
+            </div>
+		</form>
+	</div>
+</body>
+</html>

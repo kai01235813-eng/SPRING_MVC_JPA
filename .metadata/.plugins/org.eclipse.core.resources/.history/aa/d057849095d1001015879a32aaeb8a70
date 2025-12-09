@@ -1,0 +1,5 @@
+package com.oracle.oBootjpa01.controller;
+
+public class MemberController {
+
+}

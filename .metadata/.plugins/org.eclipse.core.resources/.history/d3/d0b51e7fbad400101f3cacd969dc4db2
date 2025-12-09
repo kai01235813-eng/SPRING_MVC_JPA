@@ -1,0 +1,29 @@
+package com.oracle.oBootjpaApi01.repository;
+
+import java.util.List;
+import org.springframework.stereotype.Repository;
+import com.oracle.oBootjpaApi01.domain.Member;
+import jakarta.persistence.EntityManager;
+import lombok.RequiredArgsConstructor;
+
+@Repository // 스프링에서 해당 클래스를 repository bean으로 등록
+@RequiredArgsConstructor // final 필드에 대한 생성자 자동 생성
+public class JpaMemberRepository implements MemberRepository {
+	
+	private final EntityManager em; 
+
+	@Override
+	public Long save(Member member) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<Member> findAll() {
+		// TODO Auto-generated method stub
+		List<Member> listMember = em.createQuery("select m from Member m", Member.class)
+									.getResultList();
+		return listMember;
+	}
+
+}

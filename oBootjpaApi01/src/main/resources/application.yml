@@ -1,0 +1,22 @@
+server:
+  port: 8386
+  
+# Oracle Connect
+# Datasource Bean 생성
+spring:
+  datasource:
+    driver-class-name: oracle.jdbc.driver.OracleDriver
+    url: jdbc:oracle:thin:@localhost:1521/xe
+    username: scottJpa
+    password: tiger
+
+  #Jpa Setting
+  jpa:
+    show-sql: true
+    hibernate: 
+      ddl-auto: update
+      
+      
+logging.level:
+  org.hibernate.SQL: debug
+     

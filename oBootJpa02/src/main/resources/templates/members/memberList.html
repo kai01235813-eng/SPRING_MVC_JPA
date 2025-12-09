@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>Member 조회</h1>
+	<div class="nav">
+		<form action="/members/search" method="get">
+		회원검색이름 : <input type="text" id="searchName" name="name" placeholder="회원검색이름 입력"/>
+		<button type="submit">검색</button>
+		</form>
+	</div>
+	
+	<div class="nav">
+		<form action="/findByListMembers" method="get">
+		 회원 id 큰것 : <input type="text" name="id" placeholder="회원id 입력"/>
+		 회원 급여 큰것 : <input type="text" name="sal" placeholder="회원id 입력"/>
+		 	<button type="submit">검색</button>
+	</div>
+	
+	<div class="container">
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>번호</th>
+                    <th>이름</th>
+                    <th>급여</th>
+                    <th>팀이름</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="member : ${memberList}">
+                    <td th:text="${member.id}">1</td>
+                    <td><a th:href="@{/memberModifyForm(id=${member.id})}" th:text="${member.name}"></a> </td>
+                    <td th:text="${member.sal}">sal</td>
+                    <td th:text="${member.team.name}">teamname</td>
+                </tr>
+            </tbody>
+        </table>
+	
+	</div>
+	
+</body>
+</html>

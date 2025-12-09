@@ -1,0 +1,27 @@
+package com.oracle.oBootjpaApi01.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.oracle.oBootjpaApi01.domain.Member;
+import com.oracle.oBootjpaApi01.repository.MemberRepository;
+
+import jakarta.transaction.Transactional;
+import lombok.RequiredArgsConstructor;
+
+@Service // service bean으로 등록
+@Transactional // 트랜잭션 설정
+@RequiredArgsConstructor // final 필드에 대한 생성자 자동 생성
+public class MemberService {
+	private final MemberRepository memberRepository; // service와 repository(dao) 연결
+													// RequiredArgsConstructor로 final 필드 자동 주입
+
+	public List<Member> getListAllMembe1() {
+		List<Member> listMember = memberRepository.findAll();
+		System.out.println("MemberService getListAllMembe1() listMember.size()->" + listMember.size());
+		return listMember;
+	}
+
+	
+}
