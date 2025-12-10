@@ -1,0 +1,11 @@
+server:
+  port: 8387
+  
+# Oracle Connect
+# Datasource Bean 생성
+spring:
+  datasource:
+    driver-class-name: oracle.jdbc.driver.OracleDriver
+    url: jdbc:oracle:thin:@localhost:1521/xe
+    username: scott
+    password: tiger

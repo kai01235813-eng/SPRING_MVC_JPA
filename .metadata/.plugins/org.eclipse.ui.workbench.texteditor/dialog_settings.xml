@@ -6,8 +6,11 @@
 		<item key="wholeword" value="false"/>
 		<item key="incremental" value="false"/>
 		<item key="isRegEx" value="false"/>
-		<item key="selection" value="PutMa"/>
+		<item key="selection" value="dele"/>
 		<list key="findhistory">
+			<item value="dele"/>
+			<item value="good"/>
+			<item value="bad"/>
 			<item value="Putma"/>
 			<item value="Mem"/>
 			<item value="not"/>

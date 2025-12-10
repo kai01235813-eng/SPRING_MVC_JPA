@@ -75,10 +75,10 @@ public class JpaRestApiController {
 		System.out.println("JpaRestApiController memberVer21() listMember.size()->" + listMember);
 		List<MemberRtnDto> resultList = new ArrayList<MemberRtnDto>();
 		// 보안 처리	 --> 필요 Data만 전송
-		for (Member m : listMember) {
+		for (Member m : listMember) { // 자바 기본의 collection 처리부분을 참고. for문의 향상된 버전
             MemberRtnDto memberRtnDto = new MemberRtnDto(m.getName(), m.getSal());
             System.out.println("JpaRestApiController memberVer21() memberRtnDto -> " + memberRtnDto);
-            resultList.add(memberRtnDto);
+            resultList.add(memberRtnDto); 
         }
 		System.out.println("JpaRestApiController memberVer21()->" + resultList);
 		
@@ -121,7 +121,7 @@ public class JpaRestApiController {
 		
 	}
 	
-	@DeleteMapping("/restApi/v21/members/{id}") // delete API. 삭제는 delete 매핑 사용
+	@DeleteMapping("/restApi/v21/deleteMembers/{id}") // delete API. 삭제는 delete 매핑 사용
 	public CreateMemberResponse deleteMemberV21(
 		@PathVariable("id") Long id
 		) {
@@ -202,7 +202,7 @@ public class JpaRestApiController {
 	// API 유출 dto
 	@Data
 	@AllArgsConstructor
-    private class MemberRtnDto {
+    private class MemberRtnDto { // 내부 클래스. 외부에서는 사용하지 못함. 컨트롤러 내부에서만 사용
         private String name;
         private String sal;
         }
